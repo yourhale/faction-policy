@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Faction Master Policy — Montreal Global City RP</title>
+  <style>
+    :root{--accent:#2b6cb0;--bg:#0f1724;--card:#0b1117;--muted:#9aa4b2}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial;line-height:1.5;margin:0;background:linear-gradient(180deg,#071021 0%, #071227 100%);color:#e6eef6}
+    header{padding:28px 24px;border-bottom:1px solid rgba(255,255,255,.04);display:flex;align-items:center;gap:16px}
+    .logo{width:52px;height:52px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .container{display:grid;grid-template-columns:300px 1fr;gap:20px;padding:28px;max-width:1200px;margin:0 auto}
+    nav{position:sticky;top:24px;padding:18px;background:rgba(255,255,255,.02);border-radius:12px;height:calc(100vh - 80px);overflow:auto}
+    nav h3{margin:0 0 10px 0;font-size:14px;color:var(--muted)}
+    nav a{display:block;padding:8px 10px;margin:6px 0;border-radius:8px;color:inherit;text-decoration:none}
+    nav a:hover{background:rgba(255,255,255,.02)}
+    main{padding:18px;background:linear-gradient(180deg,rgba(255,255,255,.02),transparent);border-radius:12px;min-height:60vh}
+    section{margin-bottom:26px}
+    h1{font-size:20px;margin:0 0 8px}
+    h2{font-size:16px;margin:0 0 8px}
+    p{color:#cfe3f8}
+    .meta{color:var(--muted);font-size:13px}
+    .card{background:var(--card);padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,.03)}
+    ul{margin:8px 0 8px 18px}
+    code{background:rgba(255,255,255,.03);padding:2px 6px;border-radius:6px;font-family:monospace}
+    .controls{display:flex;gap:8px;margin-left:auto}
+    .btn{background:var(--accent);color:white;padding:8px 10px;border-radius:8px;border:none;cursor:pointer}
+    .small{font-size:13px;color:var(--muted)}
+    .infraction{background:linear-gradient(90deg,#2a1a1a,#121212);padding:8px;border-radius:8px;margin-top:8px}
+    footer{padding:20px;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:920px){.container{grid-template-columns:1fr;padding:14px}nav{height:auto;position:relative}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MG</div>
+    <div>
+      <div style="font-weight:700">Faction Master Policy</div>
+      <div class="meta">Montreal Global City Role Play — Official Faction Policies</div>
+    </div>
+    <div class="controls" style="margin-left:auto">
+      <button class="btn" onclick="window.print()">Print</button>
+      <button class="btn" onclick="downloadHTML()">Download .html</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <nav class="card" aria-label="Table of contents">
+      <h3>Contents</h3>
+      <a href="#intro">Introduction</a>
+      <a href="#sec1">Section 1 — General Faction Guidelines</a>
+      <a href="#sec2">Section 2 — Privileges & Limitations</a>
+      <a href="#sec3">Section 3 — Raid, Passport & Script Limits</a>
+      <a href="#sec4">Section 4 — Behavioral Policies</a>
+      <a href="#sec5">Section 5 — EMS & LEO Policies</a>
+      <a href="#sec6">Section 6 — Activity & Leadership</a>
+      <a href="#sec7">Section 7 — Roleplay Quality</a>
+      <a href="#sec8">Section 8 — Communication</a>
+      <a href="#sec9">Section 9 — Event & Territory (Illegal)</a>
+      <a href="#sec10">Section 10 — Enforcement & Appeals</a>
+      <hr style="border:none;border-top:1px solid rgba(255,255,255,.03);margin:12px 0">
+      <div class="small">Last updated: <strong>Automatic</strong></div>
+    </nav>
+
+    <main>
+      <section id="intro" class="card">
+        <h1>Introduction</h1>
+        <p>Professionalism is key to maintaining a well-respected and organized faction. All members must adhere to the standards below.</p>
+      </section>
+
+      <section id="sec1" class="card">
+        <h2>SECTION 1: General Faction Guidelines</h2>
+        <h3>Policy 1.1 — Faction Description</h3>
+        <ul>
+          <li>Factions are structured organizations with a specific purpose.</li>
+          <li>Legal Factions are government-approved organizations (Police, EMS, etc.).</li>
+          <li>Illegal Factions are unsanctioned criminal groups (Hitman, cartels, etc.).</li>
+        </ul>
+
+        <h3>Policy 1.2 — Strike System</h3>
+        <ul>
+          <li>Maximum of 3 strikes — reaching 3 causes a forced purge.</li>
+          <li>Leaders who break rules add 1 strike to the faction.</li>
+          <li>If 3 members commit violations simultaneously, 1 strike is given.</li>
+          <li>Violating DGA Policies results in a strike per violator.</li>
+        </ul>
+
+        <h3>Policy 1.3 — Leadership Description</h3>
+        <ul>
+          <li>Leaders: invite/kick/promote/demote authority or near-top rank.</li>
+          <li>Leader status must be held for at least 24 hours to be official.</li>
+          <li>Multiple leaders allowed, but more leaders increases strike risk.</li>
+        </ul>
+      </section>
+
+      <section id="sec2" class="card">
+        <h2>SECTION 2: Faction Privileges & Limitations</h2>
+        <h3>Policy 1.4 — Illegal Faction Privileges</h3>
+        <ul>
+          <li>Allowed up to 2 dynamic doors for RP purposes.</li>
+          <li>Faction vehicles: 5–10 non-weaponized, ≤ 1000 HP.</li>
+          <li>Faction skins: 5–10 unique options, not shared with other factions.</li>
+        </ul>
+
+        <h3>Policy 1.5 — Standard Protocols & Limitations</h3>
+        <ul>
+          <li>Radios must be treated as always-on (no "I left it" RP).</li>
+          <li>Recording devices require screenshot/recording proof.</li>
+          <li>Tracking devices require script support + RP proof.</li>
+        </ul>
+
+        <h3>Legal Faction Specifics</h3>
+        <ul>
+          <li>Government gear cannot be sold/given away.</li>
+          <li>May only confiscate if target is cuffed/arrested.</li>
+          <li>Must carry cuff keys and follow hierarchy.</li>
+          <li>Badges must show first initial and last name.</li>
+        </ul>
+
+        <h3>Policy 1.6 — Roleplay Standards</h3>
+        <ul>
+          <li>Maintain realistic character behavior.</li>
+          <li>Avoid offensive language/stereotyping.</li>
+          <li>Use proper /me and /do commands; leaders model quality RP.</li>
+        </ul>
+
+        <h3>Policy 1.7 — Faction Recruitment</h3>
+        <ul>
+          <li>Recruit based on RP skill and fit; senior members mentor new ones.</li>
+        </ul>
+
+        <h3>Policy 1.8 — Disputes & Tensions</h3>
+        <ul>
+          <li>Handle problems IC first; staff assist if necessary.</li>
+          <li>FM must remain neutral and apply rules fairly.</li>
+        </ul>
+
+        <h3>Policy 1.9 — Faction Hopping</h3>
+        <ul>
+          <li>Switching factions without resignation = hopping.</li>
+          <li>Requires signed resignation + 3-day cooldown; no recommendation letters.</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Warn • 30-Day Faction Ban</div>
+      </section>
+
+      <section id="sec3" class="card">
+        <h2>SECTION 3: Raid, Passport, and Script Limitations</h2>
+        <h3>Policy 2.0 — Raid Policy</h3>
+        <strong>Request Requirements:</strong>
+        <ul>
+          <li>Minimum 5 members</li>
+          <li>Screenshots of RP dispute</li>
+          <li>Target area/individual</li>
+        </ul>
+        <strong>Execution Rules:</strong>
+        <ul>
+          <li>Must be approved and supervised by General Admin+</li>
+          <li>72-hour cooldown between raids</li>
+          <li>Raiders are persona non grata for 48 hours</li>
+          <li>LEOs may use weaponized vehicles only during raids</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Strike • Possible Faction Ban</div>
+
+        <h3>Policy 2.1 — Passport Cooldown & Identity Management</h3>
+        <ul>
+          <li>3-day cooldown between name changes</li>
+          <li>Exceptions require FM approval</li>
+          <li>Must track changename history</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Strike • Possible Suspension or Ban</div>
+      </section>
+
+      <section id="sec4" class="card">
+        <h2>SECTION 4: Behavioral & Department-Specific Policies</h2>
+        <h3>Policy 4.1 — Respect & Conduct</h3>
+        <ul>
+          <li>Show respect to all players and staff. No harassment or toxicity.</li>
+        </ul>
+        <h3>Policy 4.2 — Mature Behavior</h3>
+        <ul><li>Handle conflicts calmly and professionally.</li></ul>
+        <h3>Policy 4.3 — Conflict Resolution</h3>
+        <ul><li>Resolve IC first, then escalate to FM if necessary.</li></ul>
+        <h3>Policy 4.4 — Representation</h3>
+        <ul><li>Represent your faction respectfully and align with its values.</li></ul>
+        <h3>Policy 4.5 — Megaphone Use</h3>
+        <ul><li>Only use megaphones for valid RP reasons.</li></ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Strike • Faction Warn</div>
+
+        <h3>Policy 4.6 — OOC Use of Department Radio (/d)</h3>
+        <ul><li>/d is for IC use only. OOC chat is prohibited.</li></ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Warn • Faction Strike</div>
+      </section>
+
+      <section id="sec5" class="card">
+        <h2>SECTION 5: EMS and Law Enforcement Policies</h2>
+        <h3>Mechanic Policy</h3>
+        <ul>
+          <li>Mechanics are non-combatants while on duty. No combat or killing while working.</li>
+          <li>Players are prohibited from killing or harming mechanics while on duty.</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Warn • Faction Strike</div>
+
+        <h3>EMS Policy</h3>
+        <ul>
+          <li>Use detailed /me and /do commands. Prioritize safety and avoid conflict.</li>
+          <li>EMS are non-combatants and cannot kill or be killed while on duty.</li>
+          <li>Temporary: EMS prohibited from carrying/using firearms until locker system fixed.</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Warn • Faction Strike</div>
+
+        <h3>LEO Policy</h3>
+        <ul>
+          <li>Uniforms must match assigned faction. Vehicles for RP only. Looting prohibited without RP.</li>
+          <li>Faction items must be valued.</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Warn • Possible Faction Strike or Ban</div>
+      </section>
+
+      <section id="sec6" class="card">
+        <h2>SECTION 6: Activity, Responsibility & Leadership Management</h2>
+        <h3>Policy 6.1 — Leader Activity & Responsibility</h3>
+        <ul>
+          <li>Leaders: at least 3 active days per week. Failure to meet 7 consecutive days without notice -> temporary suspension.</li>
+          <li>Inactivity > 14 days without leave -> automatic demotion.</li>
+        </ul>
+        <div class="infraction">Infraction: Permanent Leadership Removal</div>
+
+        <h3>Policy 6.2 — Member Activity Requirement</h3>
+        <ul>
+          <li>Members: at least 5 hours of faction-related activity per week.</li>
+          <li>Inactive for 7 consecutive days may be removed. Grace period with valid LOA.</li>
+        </ul>
+        <div class="infraction">Infraction: Faction Kick • 7-Day Rejoin Cooldown</div>
+
+        <h3>Policy 6.3 — Misuse of Faction Powers</h3>
+        <ul>
+          <li>Leaders cannot kick/demote/promote without valid RP or staff approval.</li>
+          <li>Using faction authority for revenge/favoritism/corruption punished.</li>
+        </ul>
+        <div class="infraction">Infraction: 480 Minutes Jail • Faction Strike • Permanent Removal from Leadership</div>
+      </section>
+
+      <section id="sec7" class="card">
+        <h2>SECTION 7: Roleplay & Engagement Quality</h2>
+        <h3>Policy 7.1 — Event & Scenario Participation</h3>
+        <ul>
+          <li>All factions expected to participate in at least one RP event per week.</li>
+          <li>Failure to engage for three weeks may receive inactivity warning.</li>
+        </ul>
+
+        <h3>Policy 7.2 — Faction Powerplay & Fail RP</h3>
+        <ul>
+          <li>No forced actions without giving targets fair chance via /me or /do. Powergaming prohibited.</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Warning or Strike</div>
+
+        <h3>Policy 7.3 — Use of Faction Assets</h3>
+        <ul>
+          <li>Faction vehicles and items are for faction RP only. No personal use or sharing to non-members.</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Confiscation of Item • Faction Warning</div>
+      </section>
+
+      <section id="sec8" class="card">
+        <h2>SECTION 8: Communication & Internal Management</h2>
+        <h3>Policy 8.1 — Communication Conduct</h3>
+        <ul>
+          <li>Maintain professionalism in all communication platforms. No spamming, toxicity, or OOC drama in faction channels.</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Warning • Temporary Communication Ban</div>
+
+        <h3>Policy 8.2 — Report and Documentation</h3>
+        <ul>
+          <li>Leaders must keep records of warnings, promotions, strikes. Screenshots/video proof required for disputes.</li>
+          <li>False reports or altered proof will be severely penalized.</li>
+        </ul>
+        <div class="infraction">Infraction: 480 Minutes Jail • Faction Strike • Permanent Ban from Leadership</div>
+      </section>
+
+      <section id="sec9" class="card">
+        <h2>SECTION 9: Faction Event and Territory Policy (Illegal Factions)</h2>
+        <h3>Policy 9.1 — Territory & Turf Rules</h3>
+        <ul>
+          <li>Factions may attempt to hold/attempt to shutdown only 1 turf at a time.</li>
+          <li>Turf wars must be roleplayed, not randomly initiated.</li>
+        </ul>
+        <div class="infraction">Infraction: Faction Warning • Territory Forfeiture</div>
+
+        <h3>Policy 9.2 — Hostage & Robbery RP</h3>
+        <ul>
+          <li>Hostage-taking requires at least 3 active participants per side. OOC consent must be respected.</li>
+          <li>Robbery requires valid RP motive and dialogue.</li>
+        </ul>
+        <div class="infraction">Infraction: 240 Minutes Jail • Faction Warning • Possible Faction Strike</div>
+      </section>
+
+      <section id="sec10" class="card">
+        <h2>SECTION 10: Policy Enforcement</h2>
+        <h3>Policy 10.1 — Faction Moderator Authority</h3>
+        <ul>
+          <li>FM are final authority in faction management. FM decisions must be respected.</li>
+          <li>Threatening or disrespecting an FM results in instant disciplinary action.</li>
+        </ul>
+        <div class="infraction">Infraction: Faction Strike • Temporary Ban or Leadership Removal</div>
+
+        <h3>Policy 10.2 — Appeal System</h3>
+        <ul>
+          <li>Appeals must be submitted within 48 hours with proof and explanation.</li>
+          <li>Repeated or false appeals will be ignored.</li>
+        </ul>
+
+        <p>For concerns or appeals, open a ticket in the official MGCRP Discord Server and contact the Faction Moderators or DGA.</p>
+
+        <p style="margin-top:12px">Signed,<br>Faction Management Team — Montreal Global City Role Play</p>
+      </section>
+
+      <footer>
+        <div class="small">Made for MGCRP • Editable single-file website • Want a dark/light toggle, printable PDF export, or Discord integration?</div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    function downloadHTML(){
+      const blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'faction_master_policy.html';
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    }
+    // Smooth scrolling for internal nav
+    document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click', e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth',block:'start'})}));
+  </script>
+</body>
+</html>
